@@ -1,0 +1,30 @@
+h1
+{
+    color:blue;
+    font-size: 30px;
+}
+
+.standout
+{
+    color:blueviolet;
+}
+
+.image{
+    border-radius: 50%;
+}
+.image2
+{
+    border-radius: 30px;
+}
+.image3
+{
+    opacity: 0.1;
+}
+.image4
+{
+    filter: grayscale(0.1);
+}
+.image4:hover
+{
+    filter: blur(6px);
+}
